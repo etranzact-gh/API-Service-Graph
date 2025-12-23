@@ -1,0 +1,5 @@
+{
+  "name": "API Health Checker Dashboard",
+  "description": "A modern, futuristic web dashboard for an API and Server Health Monitoring System. It visually displays multiple backend APIs and services using a dynamic, color-coded network flow diagram to represent system health in real-time.",
+  "requestFramePermissions": []
+}
